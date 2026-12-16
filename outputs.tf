@@ -66,3 +66,4 @@ output "kms_key_id" {
   description = "CMEK key ID"
   value       = google_kms_crypto_key.phi_key.id
 }
+# Updated for testing 2026-12-16
